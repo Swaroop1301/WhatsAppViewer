@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#005C4B</color>
+    <string name="app_name">WA Chat Viewer</string>
+    <string name="empty_chat">No messages to display</string>
+    <string name="home_subtitle">Open an exported WhatsApp chat (.txt) to view it</string>
+    <string name="loading">Loading chat…</string>
+    <string name="match_count">%1$d of %2$d</string>
+    <string name="media_omitted">Media omitted</string>
+    <string name="no_results">No results found</string>
+    <string name="open_file">Open Chat File</string>
+    <string name="parsing_error">Failed to parse chat file</string>
+    <string name="pick_file_title">Choose a WhatsApp exported chat</string>
+    <string name="search_hint">Search…</string>
+    <string name="select_user">Select Your Name</string>
+    <style name="Theme.WhatsAppViewer" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">#202C33</item>
+        <item name="android:navigationBarColor">#0B141A</item>
+        <item name="android:windowBackground">#0B141A</item>
+    </style>
+</resources>

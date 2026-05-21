@@ -1,0 +1,19 @@
+R_DEF: Internal format may change without notice
+local
+color ic_launcher_background
+drawable ic_launcher_foreground
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+string empty_chat
+string home_subtitle
+string loading
+string match_count
+string media_omitted
+string no_results
+string open_file
+string parsing_error
+string pick_file_title
+string search_hint
+string select_user
+style Theme.WhatsAppViewer
